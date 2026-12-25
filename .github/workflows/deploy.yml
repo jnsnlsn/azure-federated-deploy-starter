@@ -38,6 +38,3 @@ jobs:
         with:
           app-name: ${{ env.AZURE_WEBAPP_NAME }}
           package: .
-      # ==== TODO 1: Azure sign-in step (added during the lab) ====
-
-      # ==== TODO 2: Deploy step (added during the lab) ====
